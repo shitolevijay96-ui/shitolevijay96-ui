@@ -1,5 +1,18 @@
-# 💫 About Me:
-👋 Hi, I'm Vijay Shitole, a BCS Computer Science Graduate (2026).<br><br>- 💻 Aspiring Java Developer passionate about building real-world applications.<br>- ☕ Skilled in Java, C, C++, and JavaScript.<br>- 🚀 Learning Spring Boot, Hibernate, JDBC, and backend development.<br>- 🗄️ Interested in MySQL, MongoDB, and database management.<br>- 🏦 Working on projects like Banking Management System.<br>- 🌱 Always learning new technologies and improving my coding skills.<br>- 🎯 My goal is to become a skilled Java Developer and build impactful software solutions.<br><br>"Code. Learn. Build. Repeat." 🚀
+💫 About Me:
+
+👋 Hi, I'm Vijay Shitole, a BCS Computer Science Graduate (2026).
+
+- 💻 Aspiring Java Developer passionate about backend development.
+- ☕ Skilled in Java, Core Java, C, and C++.
+- 🌐 Familiar with HTML, CSS, and Web Technologies.
+- 🚀 Currently learning Spring Boot and improving my backend development skills.
+- 🗄️ Knowledge of JDBC, SQL, MySQL, and Database Management.
+- 🛠️ Academic Project: Crime Complaint Management System.
+- 📚 Familiar with OOP concepts, Data Structures, and Java Programming Fundamentals.
+- 🌱 Always eager to learn new technologies and develop practical applications.
+- 🎯 Focused on becoming a skilled Java Developer and building real-world software solutions.
+
+"Code. Learn. Build. Repeat." 🚀
 
 
 ## 🌐 Socials:
